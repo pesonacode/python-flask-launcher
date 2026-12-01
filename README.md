@@ -50,3 +50,21 @@ Python_Flask_Launcher/
 ├── main.py                       # Complete standalone PyQt6 application
 ├── requirements.txt              # Python dependencies
 └── README.md                     # Documentation
+
+## 🛠️ Quick Start (Run from Source)
+
+1. **Clone this repository:**
+   ```bash
+   git clone [https://github.com/pesonacode/python-flask-launcher.git](https://github.com/pesonacode/python-flask-launcher.git)
+   cd python-flask-launcher
+   ```
+
+2. **Install required packages:**
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+3. **Run the application:**
+   ```bash
+   python main.py
+   ```
