@@ -51,14 +51,17 @@ Python_Flask_Launcher/
 ├── requirements.txt              # Python dependencies
 └── README.md                     # Documentation
 
+
+
+   ```
+
+
 ## 🛠️ Quick Start (Run from Source)
 
 1. **Clone this repository:**
    ```bash
    git clone [https://github.com/pesonacode/python-flask-launcher.git](https://github.com/pesonacode/python-flask-launcher.git)
    cd python-flask-launcher
-   ```
-
 2. **Install required packages:**
    ```bash
    python -m pip install -r requirements.txt
@@ -68,3 +71,5 @@ Python_Flask_Launcher/
    ```bash
    python main.py
    ```
+
+
