@@ -11,6 +11,7 @@
     <img src="https://img.shields.io/badge/License-MIT-8B5CF6?style=for-the-badge" alt="License" />
   </p>
 </div>
+<img width="1083" height="872" alt="Screenshot_851" src="https://github.com/user-attachments/assets/6a9cd2cc-a109-4a04-a8d8-fc90f6b7027f" />
 
 ---
 
