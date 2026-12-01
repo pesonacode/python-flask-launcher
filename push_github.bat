@@ -37,11 +37,13 @@ set /p COMMIT_MSG="Enter commit message (press Enter for default v1.1.0 update):
 if "%COMMIT_MSG%"=="" set COMMIT_MSG=Update v1.1.0: Change Web Dashboard port to 5959 and add auto-push script
 
 echo.
-echo Staging files...
+echo Staging and committing local files...
 git add .
-
-echo Committing changes...
 git commit -m "%COMMIT_MSG%"
+
+echo.
+echo Syncing with remote repository...
+git pull origin main --allow-unrelated-histories -X ours --no-edit
 
 echo.
 echo Pushing to GitHub (origin main)...
@@ -52,7 +54,7 @@ if %errorlevel% equ 0 (
     echo [SUCCESS] Repository updated at:
     echo https://github.com/pesonacode/python-flask-launcher
 ) else (
-    echo [WARNING] Push failed. If remote has newer commits, run: git pull --rebase origin main
+    echo [ERROR] Push failed. Check your internet connection or GitHub login.
 )
 echo.
 pause
